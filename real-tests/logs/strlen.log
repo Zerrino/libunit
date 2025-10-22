@@ -1,0 +1,4 @@
+strlen   :     basic_test : [OK]
+strlen   :      null_test : [SIGSEGV]
+strlen   :      hard_test : [OK]
+------------------------- : [2/3]

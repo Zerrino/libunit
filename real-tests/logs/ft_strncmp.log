@@ -1,0 +1,4 @@
+ft_strnc :     basic_test : [OK]
+ft_strnc :      null_test : [SIGSEGV]
+ft_strnc :   not_equ_test : [KO]
+------------------------- : [1/3]

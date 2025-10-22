@@ -1,0 +1,20 @@
+ft_putst :     basic_test : 
+--------------------
+Expected output:
+[TEST]
+--------------------
+Actual output:
+[TEST]
+--------------------
+[OK]
+ft_putst :      null_test : [OK]
+ft_putst :      hard_test : 
+--------------------
+Expected output:
+[TE]
+--------------------
+Actual output:
+[TE]
+--------------------
+[OK]
+------------------------- : [3/3]

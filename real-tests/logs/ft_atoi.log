@@ -1,0 +1,8 @@
+ft_atoi  :      atoi_hard : [OK]
+ft_atoi  : atoi_space_sym : [KO]
+ft_atoi  : atoi_multiple_ : [KO]
+ft_atoi  : atoi_big_neg_n : [OK]
+ft_atoi  : atoi_normal_nu : [OK]
+ft_atoi  : atoi_big_numbe : [OK]
+ft_atoi  : atoi_null_test : [SIGSEGV]
+------------------------- : [4/7]
